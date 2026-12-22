@@ -1,6 +1,6 @@
 # Política de Privacidade — Aprenda os Estados do Brasil
 
-**Última atualização:** 18 de junho de 2026
+**Última atualização:** 22 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo **Aprenda os Estados do Brasil** ("o Aplicativo") trata as informações dos usuários.
 
@@ -22,9 +22,15 @@ Essas informações são tratadas de acordo com a [Política de Privacidade do G
 
 O usuário pode gerenciar ou desativar a personalização de anúncios nas configurações do seu dispositivo Android, em **Configurações > Google > Anúncios**.
 
+O usuário também pode remover os anúncios por meio de uma compra única dentro do Aplicativo. Após a confirmação da compra, o Aplicativo deixa de solicitar anúncios ao AdMob.
+
+### Compras no Aplicativo (Google Play)
+
+O pagamento é processado pelo **Google Play**. O Aplicativo não recebe nem armazena dados de pagamento; apenas consulta o Google Play para saber se a compra foi realizada e guarda esse status localmente no dispositivo.
+
 ## 3. Compartilhamento de dados com terceiros
 
-O Aplicativo em si não compartilha dados com terceiros. O único tratamento de dados por terceiros ocorre por meio do SDK do Google AdMob, conforme descrito no item 2.
+O Aplicativo em si não compartilha dados com terceiros. O único tratamento de dados por terceiros ocorre por meio do SDK do Google AdMob e, em caso de compra, do Google Play, conforme descrito no item 2.
 
 ## 4. Uso por menores de idade
 
